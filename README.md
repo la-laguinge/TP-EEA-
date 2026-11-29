@@ -14,11 +14,25 @@ Especialización / Maestría en Explotación de Datos y Descubrimiento del Conoc
 - **H₂ (Especificidad por régimen):** en crisis sistémicas no petroleras el estrés se propaga transversalmente absorbiendo al sector dentro del núcleo del mercado; en calma mantiene una integración periférica moderada.
 
 ## Estructura del repositorio y orden de ejecución en R
-1. `00_descargar_precios_limpios.R`: usa `sp500_companies.csv` (Kaggle) y descarga precios ajustados diarios limpios (2010–2024) + WTI (`CL=F`) y S&P 500 (`^GSPC`) vía `quantmod`.
-2. `03_simulacion_glasso_lambda.R`: simulación modular sintética (`p = 60`, 4 módulos) + validación Monte Carlo comparando Pearson, GLASSO+EBIC y GLASSO+StARS.
-3. `04_aplicacion_sp500_glasso.R`: estimación en panel fijo balanceado (`p = 118`, `n = 126` días hábiles en 6 ventanas), tests de permutación (1.000 réplicas), mapa de contagio sectorial, análisis de robustez y red interactiva (`visNetwork`).
-4. `resultados_parte3_simulacion/` y `resultados_parte4_sp500/`: tablas CSV, gráficos PNG y visualización interactiva HTML.
+1. **Datos de entrada necesarios** (en la raíz del proyecto):
+   - `sp500_companies.csv`: catálogo de tickers, sectores GICS y capitalización (dataset S&P 500 Stocks de Kaggle).
+   - `sp500_stocks_clean.csv`: precios diarios ajustados (`Adj Close`, 2010–2024) descargados vía Yahoo Finance (`quantmod`) para subsanar los valores faltantes del CSV original de Kaggle (donde 17 de 22 empresas de *Energy* no tenían precios).
+   - `macro_wti_sp500.csv`: series diarias de referencia del futuro de crudo WTI (`CL=F`) y del índice S&P 500 (`^GSPC`).
 
+2. **`EEA Parte 1.R`** — *Validación de diseño empírico, horizontes y selección de λ*
+   - Construye el panel fijo balanceado (todas las acciones de *Energy* + Top 10 por capitalización de cada otro sector GICS con cobertura 2011–2024).
+   - Evalúa 8 ventanas candidatas en dos horizontes (`n = 126` vs. `n = 252` días hábiles), comparando **EBIC** ($\gamma = 0{,}5$), **StARS** ($\beta = 0{,}05$) y corte a densidad controlada (~5%), además de un mapa preliminar de puentes sectoriales.
+   - **Salidas:** carpeta `validacion_parte1_final/` (2 CSV y 3 gráficos PNG).
+
+3. **`EEA Parte 3.R`** — *Simulación controlada y elección de λ (EBIC vs. StARS)*
+   - Genera un mercado sintético modular conocido mediante `huge.generator(graph = "cluster")` (`p = 60`, 4 módulos disjuntos de 15 activos).
+   - Compara recuperación de aristas (Precisión, Recall y F1-Score) entre Correlación de Pearson, GLASSO + EBIC ($\gamma = 0{,}50$ y $0{,}25$) y GLASSO + StARS ($\beta = 0{,}05$), e incluye validación Monte Carlo (15 réplicas) para $n = 180 > p$ y $n = 60 = p$.
+   - **Salidas:** carpeta `resultados_parte3_simulacion/` (2 CSV y 4 gráficos PNG).
+
+4. **`EEA Parte 4.R`** — *Aplicación empírica definitiva en el S&P 500 (2011–2024)*
+   - Estima redes condicionales con transformación No-Paranormal (`huge.npn`) y GLASSO (`nlambda = 50`) sobre el panel fijo balanceado (`p = 118`: 18 *Energy* + 100 del resto) en 6 ventanas cronológicas de exactos `n = 126` días hábiles (`2011 Deuda Europea`, `2014 Caída Crudo`, `2017 Calma`, `2020 COVID-19`, `2022 Shock Ucrania`, `2024 Calma Reciente`).
+   - Compara GLASSO + StARS, GLASSO a densidad ~5% y Pearson a igual densidad; calcula modularidad GICS, centralidad de intermediación (*betweenness*) relativa, tests de permutación (1.000 réplicas), mapa de contagio hacia los otros 10 sectores GICS, curva de robustez por densidad y una visualización interactiva en HTML.
+   - **Salidas:** carpeta `resultados_parte4_sp500/` (4 CSV, 6 gráficos PNG y `red_interactiva_2022.html`).
 ## Paquetes de R utilizados
 `dplyr`, `tidyr`, `readr`, `quantmod`, `huge`, `igraph`, `ggplot2`, `viridis`, `visNetwork` (opcional).
 
