@@ -6,9 +6,8 @@ Especialización / Maestría en Explotación de Datos y Descubrimiento del Conoc
 
 ## Integrantes y contacto
 - Luis María Laguinge
-- [Integrante 2]
-- [Integrante 3 — si aplica]
-- Contacto: [correo_electronico@ejemplo.com]
+- Mario Enrique Freites Moreno
+- Marcos Trigueros
 
 ## Hipótesis de investigación
 - **H₁ (Desacople modular):** frente a shocks exógenos en el precio del crudo, el sector *Energy* del S&P 500 reduce sus vínculos condicionales con el resto del mercado y forma un módulo cohesionado internamente.
