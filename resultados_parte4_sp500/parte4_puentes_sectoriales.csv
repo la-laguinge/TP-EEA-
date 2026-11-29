@@ -1,0 +1,121 @@
+id,etiqueta,regimen,sector_destino,aristas_ES,densidad_ES,metodo
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Basic Materials,36,0.2,GLASSO (Densidad ~5%)
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Communication Services,4,0.022222222222222223,GLASSO (Densidad ~5%)
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Consumer Cyclical,0,0,GLASSO (Densidad ~5%)
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Consumer Defensive,2,0.011111111111111112,GLASSO (Densidad ~5%)
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Financial Services,12,0.06666666666666667,GLASSO (Densidad ~5%)
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Healthcare,4,0.022222222222222223,GLASSO (Densidad ~5%)
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Industrials,38,0.2111111111111111,GLASSO (Densidad ~5%)
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Real Estate,1,0.005555555555555556,GLASSO (Densidad ~5%)
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Technology,0,0,GLASSO (Densidad ~5%)
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Utilities,4,0.022222222222222223,GLASSO (Densidad ~5%)
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Basic Materials,15,0.08333333333333333,GLASSO + StARS
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Communication Services,0,0,GLASSO + StARS
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Consumer Cyclical,0,0,GLASSO + StARS
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Consumer Defensive,0,0,GLASSO + StARS
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Financial Services,2,0.011111111111111112,GLASSO + StARS
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Healthcare,0,0,GLASSO + StARS
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Industrials,12,0.06666666666666667,GLASSO + StARS
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Real Estate,0,0,GLASSO + StARS
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Technology,0,0,GLASSO + StARS
+01_Euro_2011,2011: Deuda Europea,Crisis No Petrolera,Utilities,0,0,GLASSO + StARS
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Basic Materials,16,0.08888888888888889,GLASSO (Densidad ~5%)
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Communication Services,0,0,GLASSO (Densidad ~5%)
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Consumer Cyclical,0,0,GLASSO (Densidad ~5%)
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Consumer Defensive,0,0,GLASSO (Densidad ~5%)
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Financial Services,0,0,GLASSO (Densidad ~5%)
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Healthcare,0,0,GLASSO (Densidad ~5%)
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Industrials,8,0.044444444444444446,GLASSO (Densidad ~5%)
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Real Estate,0,0,GLASSO (Densidad ~5%)
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Technology,0,0,GLASSO (Densidad ~5%)
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Utilities,0,0,GLASSO (Densidad ~5%)
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Basic Materials,16,0.08888888888888889,GLASSO + StARS
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Communication Services,0,0,GLASSO + StARS
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Consumer Cyclical,0,0,GLASSO + StARS
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Consumer Defensive,0,0,GLASSO + StARS
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Financial Services,0,0,GLASSO + StARS
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Healthcare,0,0,GLASSO + StARS
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Industrials,8,0.044444444444444446,GLASSO + StARS
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Real Estate,0,0,GLASSO + StARS
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Technology,0,0,GLASSO + StARS
+02_OilCrash_2014,2014: Caida Crudo,Shock Petrolero (↓),Utilities,0,0,GLASSO + StARS
+03_Calma_2017,2017: Calma,Calma,Basic Materials,1,0.005555555555555556,GLASSO (Densidad ~5%)
+03_Calma_2017,2017: Calma,Calma,Communication Services,0,0,GLASSO (Densidad ~5%)
+03_Calma_2017,2017: Calma,Calma,Consumer Cyclical,0,0,GLASSO (Densidad ~5%)
+03_Calma_2017,2017: Calma,Calma,Consumer Defensive,0,0,GLASSO (Densidad ~5%)
+03_Calma_2017,2017: Calma,Calma,Financial Services,0,0,GLASSO (Densidad ~5%)
+03_Calma_2017,2017: Calma,Calma,Healthcare,0,0,GLASSO (Densidad ~5%)
+03_Calma_2017,2017: Calma,Calma,Industrials,2,0.011111111111111112,GLASSO (Densidad ~5%)
+03_Calma_2017,2017: Calma,Calma,Real Estate,0,0,GLASSO (Densidad ~5%)
+03_Calma_2017,2017: Calma,Calma,Technology,0,0,GLASSO (Densidad ~5%)
+03_Calma_2017,2017: Calma,Calma,Utilities,0,0,GLASSO (Densidad ~5%)
+03_Calma_2017,2017: Calma,Calma,Basic Materials,4,0.022222222222222223,GLASSO + StARS
+03_Calma_2017,2017: Calma,Calma,Communication Services,0,0,GLASSO + StARS
+03_Calma_2017,2017: Calma,Calma,Consumer Cyclical,0,0,GLASSO + StARS
+03_Calma_2017,2017: Calma,Calma,Consumer Defensive,0,0,GLASSO + StARS
+03_Calma_2017,2017: Calma,Calma,Financial Services,0,0,GLASSO + StARS
+03_Calma_2017,2017: Calma,Calma,Healthcare,0,0,GLASSO + StARS
+03_Calma_2017,2017: Calma,Calma,Industrials,3,0.016666666666666666,GLASSO + StARS
+03_Calma_2017,2017: Calma,Calma,Real Estate,0,0,GLASSO + StARS
+03_Calma_2017,2017: Calma,Calma,Technology,0,0,GLASSO + StARS
+03_Calma_2017,2017: Calma,Calma,Utilities,0,0,GLASSO + StARS
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Basic Materials,0,0,GLASSO (Densidad ~5%)
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Communication Services,0,0,GLASSO (Densidad ~5%)
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Consumer Cyclical,0,0,GLASSO (Densidad ~5%)
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Consumer Defensive,0,0,GLASSO (Densidad ~5%)
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Financial Services,12,0.06666666666666667,GLASSO (Densidad ~5%)
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Healthcare,0,0,GLASSO (Densidad ~5%)
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Industrials,3,0.016666666666666666,GLASSO (Densidad ~5%)
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Real Estate,0,0,GLASSO (Densidad ~5%)
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Technology,0,0,GLASSO (Densidad ~5%)
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Utilities,0,0,GLASSO (Densidad ~5%)
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Basic Materials,0,0,GLASSO + StARS
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Communication Services,0,0,GLASSO + StARS
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Consumer Cyclical,0,0,GLASSO + StARS
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Consumer Defensive,0,0,GLASSO + StARS
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Financial Services,12,0.06666666666666667,GLASSO + StARS
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Healthcare,0,0,GLASSO + StARS
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Industrials,3,0.016666666666666666,GLASSO + StARS
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Real Estate,0,0,GLASSO + StARS
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Technology,0,0,GLASSO + StARS
+04_COVID_2020,2020: COVID-19,Sistemico Mixto,Utilities,0,0,GLASSO + StARS
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Basic Materials,0,0,GLASSO (Densidad ~5%)
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Communication Services,0,0,GLASSO (Densidad ~5%)
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Consumer Cyclical,0,0,GLASSO (Densidad ~5%)
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Consumer Defensive,0,0,GLASSO (Densidad ~5%)
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Financial Services,0,0,GLASSO (Densidad ~5%)
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Healthcare,0,0,GLASSO (Densidad ~5%)
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Industrials,0,0,GLASSO (Densidad ~5%)
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Real Estate,0,0,GLASSO (Densidad ~5%)
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Technology,0,0,GLASSO (Densidad ~5%)
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Utilities,1,0.005555555555555556,GLASSO (Densidad ~5%)
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Basic Materials,0,0,GLASSO + StARS
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Communication Services,0,0,GLASSO + StARS
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Consumer Cyclical,0,0,GLASSO + StARS
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Consumer Defensive,0,0,GLASSO + StARS
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Financial Services,0,0,GLASSO + StARS
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Healthcare,0,0,GLASSO + StARS
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Industrials,0,0,GLASSO + StARS
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Real Estate,0,0,GLASSO + StARS
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Technology,0,0,GLASSO + StARS
+05_OilSpike_2022,2022: Shock Ucrania,Shock Petrolero (↑),Utilities,2,0.011111111111111112,GLASSO + StARS
+06_Calma_2024,2024: Calma Reciente,Calma,Basic Materials,1,0.005555555555555556,GLASSO (Densidad ~5%)
+06_Calma_2024,2024: Calma Reciente,Calma,Communication Services,0,0,GLASSO (Densidad ~5%)
+06_Calma_2024,2024: Calma Reciente,Calma,Consumer Cyclical,0,0,GLASSO (Densidad ~5%)
+06_Calma_2024,2024: Calma Reciente,Calma,Consumer Defensive,1,0.005555555555555556,GLASSO (Densidad ~5%)
+06_Calma_2024,2024: Calma Reciente,Calma,Financial Services,1,0.005555555555555556,GLASSO (Densidad ~5%)
+06_Calma_2024,2024: Calma Reciente,Calma,Healthcare,0,0,GLASSO (Densidad ~5%)
+06_Calma_2024,2024: Calma Reciente,Calma,Industrials,0,0,GLASSO (Densidad ~5%)
+06_Calma_2024,2024: Calma Reciente,Calma,Real Estate,1,0.005555555555555556,GLASSO (Densidad ~5%)
+06_Calma_2024,2024: Calma Reciente,Calma,Technology,0,0,GLASSO (Densidad ~5%)
+06_Calma_2024,2024: Calma Reciente,Calma,Utilities,10,0.05555555555555555,GLASSO (Densidad ~5%)
+06_Calma_2024,2024: Calma Reciente,Calma,Basic Materials,4,0.022222222222222223,GLASSO + StARS
+06_Calma_2024,2024: Calma Reciente,Calma,Communication Services,0,0,GLASSO + StARS
+06_Calma_2024,2024: Calma Reciente,Calma,Consumer Cyclical,0,0,GLASSO + StARS
+06_Calma_2024,2024: Calma Reciente,Calma,Consumer Defensive,1,0.005555555555555556,GLASSO + StARS
+06_Calma_2024,2024: Calma Reciente,Calma,Financial Services,1,0.005555555555555556,GLASSO + StARS
+06_Calma_2024,2024: Calma Reciente,Calma,Healthcare,0,0,GLASSO + StARS
+06_Calma_2024,2024: Calma Reciente,Calma,Industrials,0,0,GLASSO + StARS
+06_Calma_2024,2024: Calma Reciente,Calma,Real Estate,1,0.005555555555555556,GLASSO + StARS
+06_Calma_2024,2024: Calma Reciente,Calma,Technology,0,0,GLASSO + StARS
+06_Calma_2024,2024: Calma Reciente,Calma,Utilities,11,0.06111111111111111,GLASSO + StARS

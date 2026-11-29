@@ -1,0 +1,321 @@
+horizonte,id,regimen,sector_destino,aristas_ES,densidad_ES,criterio
+n = 126,01_Calma_2017,Calma,Basic Materials,3,0.016666666666666666,StARS (b=0.05)
+n = 126,01_Calma_2017,Calma,Communication Services,0,0,StARS (b=0.05)
+n = 126,01_Calma_2017,Calma,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 126,01_Calma_2017,Calma,Consumer Defensive,0,0,StARS (b=0.05)
+n = 126,01_Calma_2017,Calma,Financial Services,0,0,StARS (b=0.05)
+n = 126,01_Calma_2017,Calma,Healthcare,0,0,StARS (b=0.05)
+n = 126,01_Calma_2017,Calma,Industrials,2,0.011111111111111112,StARS (b=0.05)
+n = 126,01_Calma_2017,Calma,Real Estate,0,0,StARS (b=0.05)
+n = 126,01_Calma_2017,Calma,Technology,0,0,StARS (b=0.05)
+n = 126,01_Calma_2017,Calma,Utilities,0,0,StARS (b=0.05)
+n = 126,01_Calma_2017,Calma,Basic Materials,3,0.016666666666666666,Densidad ~5%
+n = 126,01_Calma_2017,Calma,Communication Services,0,0,Densidad ~5%
+n = 126,01_Calma_2017,Calma,Consumer Cyclical,0,0,Densidad ~5%
+n = 126,01_Calma_2017,Calma,Consumer Defensive,0,0,Densidad ~5%
+n = 126,01_Calma_2017,Calma,Financial Services,0,0,Densidad ~5%
+n = 126,01_Calma_2017,Calma,Healthcare,0,0,Densidad ~5%
+n = 126,01_Calma_2017,Calma,Industrials,2,0.011111111111111112,Densidad ~5%
+n = 126,01_Calma_2017,Calma,Real Estate,0,0,Densidad ~5%
+n = 126,01_Calma_2017,Calma,Technology,0,0,Densidad ~5%
+n = 126,01_Calma_2017,Calma,Utilities,0,0,Densidad ~5%
+n = 126,02_Calma_2024,Calma,Basic Materials,1,0.005555555555555556,StARS (b=0.05)
+n = 126,02_Calma_2024,Calma,Communication Services,0,0,StARS (b=0.05)
+n = 126,02_Calma_2024,Calma,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 126,02_Calma_2024,Calma,Consumer Defensive,1,0.005555555555555556,StARS (b=0.05)
+n = 126,02_Calma_2024,Calma,Financial Services,1,0.005555555555555556,StARS (b=0.05)
+n = 126,02_Calma_2024,Calma,Healthcare,0,0,StARS (b=0.05)
+n = 126,02_Calma_2024,Calma,Industrials,0,0,StARS (b=0.05)
+n = 126,02_Calma_2024,Calma,Real Estate,1,0.005555555555555556,StARS (b=0.05)
+n = 126,02_Calma_2024,Calma,Technology,0,0,StARS (b=0.05)
+n = 126,02_Calma_2024,Calma,Utilities,8,0.044444444444444446,StARS (b=0.05)
+n = 126,02_Calma_2024,Calma,Basic Materials,1,0.005555555555555556,Densidad ~5%
+n = 126,02_Calma_2024,Calma,Communication Services,0,0,Densidad ~5%
+n = 126,02_Calma_2024,Calma,Consumer Cyclical,0,0,Densidad ~5%
+n = 126,02_Calma_2024,Calma,Consumer Defensive,1,0.005555555555555556,Densidad ~5%
+n = 126,02_Calma_2024,Calma,Financial Services,1,0.005555555555555556,Densidad ~5%
+n = 126,02_Calma_2024,Calma,Healthcare,0,0,Densidad ~5%
+n = 126,02_Calma_2024,Calma,Industrials,0,0,Densidad ~5%
+n = 126,02_Calma_2024,Calma,Real Estate,1,0.005555555555555556,Densidad ~5%
+n = 126,02_Calma_2024,Calma,Technology,0,0,Densidad ~5%
+n = 126,02_Calma_2024,Calma,Utilities,8,0.044444444444444446,Densidad ~5%
+n = 126,03_OilCrash_2014,Shock Petrolero,Basic Materials,13,0.07222222222222222,StARS (b=0.05)
+n = 126,03_OilCrash_2014,Shock Petrolero,Communication Services,0,0,StARS (b=0.05)
+n = 126,03_OilCrash_2014,Shock Petrolero,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 126,03_OilCrash_2014,Shock Petrolero,Consumer Defensive,0,0,StARS (b=0.05)
+n = 126,03_OilCrash_2014,Shock Petrolero,Financial Services,0,0,StARS (b=0.05)
+n = 126,03_OilCrash_2014,Shock Petrolero,Healthcare,0,0,StARS (b=0.05)
+n = 126,03_OilCrash_2014,Shock Petrolero,Industrials,5,0.027777777777777776,StARS (b=0.05)
+n = 126,03_OilCrash_2014,Shock Petrolero,Real Estate,0,0,StARS (b=0.05)
+n = 126,03_OilCrash_2014,Shock Petrolero,Technology,0,0,StARS (b=0.05)
+n = 126,03_OilCrash_2014,Shock Petrolero,Utilities,0,0,StARS (b=0.05)
+n = 126,03_OilCrash_2014,Shock Petrolero,Basic Materials,13,0.07222222222222222,Densidad ~5%
+n = 126,03_OilCrash_2014,Shock Petrolero,Communication Services,0,0,Densidad ~5%
+n = 126,03_OilCrash_2014,Shock Petrolero,Consumer Cyclical,0,0,Densidad ~5%
+n = 126,03_OilCrash_2014,Shock Petrolero,Consumer Defensive,0,0,Densidad ~5%
+n = 126,03_OilCrash_2014,Shock Petrolero,Financial Services,0,0,Densidad ~5%
+n = 126,03_OilCrash_2014,Shock Petrolero,Healthcare,0,0,Densidad ~5%
+n = 126,03_OilCrash_2014,Shock Petrolero,Industrials,5,0.027777777777777776,Densidad ~5%
+n = 126,03_OilCrash_2014,Shock Petrolero,Real Estate,0,0,Densidad ~5%
+n = 126,03_OilCrash_2014,Shock Petrolero,Technology,0,0,Densidad ~5%
+n = 126,03_OilCrash_2014,Shock Petrolero,Utilities,0,0,Densidad ~5%
+n = 126,04_OilBottom_2015,Shock Petrolero,Basic Materials,0,0,StARS (b=0.05)
+n = 126,04_OilBottom_2015,Shock Petrolero,Communication Services,0,0,StARS (b=0.05)
+n = 126,04_OilBottom_2015,Shock Petrolero,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 126,04_OilBottom_2015,Shock Petrolero,Consumer Defensive,0,0,StARS (b=0.05)
+n = 126,04_OilBottom_2015,Shock Petrolero,Financial Services,0,0,StARS (b=0.05)
+n = 126,04_OilBottom_2015,Shock Petrolero,Healthcare,0,0,StARS (b=0.05)
+n = 126,04_OilBottom_2015,Shock Petrolero,Industrials,2,0.011111111111111112,StARS (b=0.05)
+n = 126,04_OilBottom_2015,Shock Petrolero,Real Estate,0,0,StARS (b=0.05)
+n = 126,04_OilBottom_2015,Shock Petrolero,Technology,0,0,StARS (b=0.05)
+n = 126,04_OilBottom_2015,Shock Petrolero,Utilities,0,0,StARS (b=0.05)
+n = 126,04_OilBottom_2015,Shock Petrolero,Basic Materials,0,0,Densidad ~5%
+n = 126,04_OilBottom_2015,Shock Petrolero,Communication Services,0,0,Densidad ~5%
+n = 126,04_OilBottom_2015,Shock Petrolero,Consumer Cyclical,0,0,Densidad ~5%
+n = 126,04_OilBottom_2015,Shock Petrolero,Consumer Defensive,0,0,Densidad ~5%
+n = 126,04_OilBottom_2015,Shock Petrolero,Financial Services,0,0,Densidad ~5%
+n = 126,04_OilBottom_2015,Shock Petrolero,Healthcare,0,0,Densidad ~5%
+n = 126,04_OilBottom_2015,Shock Petrolero,Industrials,8,0.044444444444444446,Densidad ~5%
+n = 126,04_OilBottom_2015,Shock Petrolero,Real Estate,0,0,Densidad ~5%
+n = 126,04_OilBottom_2015,Shock Petrolero,Technology,2,0.011111111111111112,Densidad ~5%
+n = 126,04_OilBottom_2015,Shock Petrolero,Utilities,0,0,Densidad ~5%
+n = 126,05_OilSpike_2022,Shock Petrolero,Basic Materials,0,0,StARS (b=0.05)
+n = 126,05_OilSpike_2022,Shock Petrolero,Communication Services,0,0,StARS (b=0.05)
+n = 126,05_OilSpike_2022,Shock Petrolero,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 126,05_OilSpike_2022,Shock Petrolero,Consumer Defensive,0,0,StARS (b=0.05)
+n = 126,05_OilSpike_2022,Shock Petrolero,Financial Services,0,0,StARS (b=0.05)
+n = 126,05_OilSpike_2022,Shock Petrolero,Healthcare,0,0,StARS (b=0.05)
+n = 126,05_OilSpike_2022,Shock Petrolero,Industrials,0,0,StARS (b=0.05)
+n = 126,05_OilSpike_2022,Shock Petrolero,Real Estate,0,0,StARS (b=0.05)
+n = 126,05_OilSpike_2022,Shock Petrolero,Technology,0,0,StARS (b=0.05)
+n = 126,05_OilSpike_2022,Shock Petrolero,Utilities,0,0,StARS (b=0.05)
+n = 126,05_OilSpike_2022,Shock Petrolero,Basic Materials,0,0,Densidad ~5%
+n = 126,05_OilSpike_2022,Shock Petrolero,Communication Services,0,0,Densidad ~5%
+n = 126,05_OilSpike_2022,Shock Petrolero,Consumer Cyclical,0,0,Densidad ~5%
+n = 126,05_OilSpike_2022,Shock Petrolero,Consumer Defensive,0,0,Densidad ~5%
+n = 126,05_OilSpike_2022,Shock Petrolero,Financial Services,0,0,Densidad ~5%
+n = 126,05_OilSpike_2022,Shock Petrolero,Healthcare,0,0,Densidad ~5%
+n = 126,05_OilSpike_2022,Shock Petrolero,Industrials,0,0,Densidad ~5%
+n = 126,05_OilSpike_2022,Shock Petrolero,Real Estate,0,0,Densidad ~5%
+n = 126,05_OilSpike_2022,Shock Petrolero,Technology,0,0,Densidad ~5%
+n = 126,05_OilSpike_2022,Shock Petrolero,Utilities,0,0,Densidad ~5%
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Basic Materials,14,0.07777777777777778,StARS (b=0.05)
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Communication Services,0,0,StARS (b=0.05)
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Consumer Defensive,0,0,StARS (b=0.05)
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Financial Services,2,0.011111111111111112,StARS (b=0.05)
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Healthcare,0,0,StARS (b=0.05)
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Industrials,3,0.016666666666666666,StARS (b=0.05)
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Real Estate,0,0,StARS (b=0.05)
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Technology,0,0,StARS (b=0.05)
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Utilities,0,0,StARS (b=0.05)
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Basic Materials,45,0.25,Densidad ~5%
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Communication Services,10,0.05555555555555555,Densidad ~5%
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Consumer Cyclical,0,0,Densidad ~5%
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Consumer Defensive,2,0.011111111111111112,Densidad ~5%
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Financial Services,17,0.09444444444444444,Densidad ~5%
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Healthcare,12,0.06666666666666667,Densidad ~5%
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Industrials,54,0.3,Densidad ~5%
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Real Estate,8,0.044444444444444446,Densidad ~5%
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Technology,1,0.005555555555555556,Densidad ~5%
+n = 126,06_NoOil_Euro2011,Crisis No Petrolera,Utilities,4,0.022222222222222223,Densidad ~5%
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Basic Materials,0,0,StARS (b=0.05)
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Communication Services,0,0,StARS (b=0.05)
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Consumer Defensive,0,0,StARS (b=0.05)
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Financial Services,1,0.005555555555555556,StARS (b=0.05)
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Healthcare,0,0,StARS (b=0.05)
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Industrials,0,0,StARS (b=0.05)
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Real Estate,0,0,StARS (b=0.05)
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Technology,3,0.016666666666666666,StARS (b=0.05)
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Utilities,0,0,StARS (b=0.05)
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Basic Materials,0,0,Densidad ~5%
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Communication Services,0,0,Densidad ~5%
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Consumer Cyclical,0,0,Densidad ~5%
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Consumer Defensive,0,0,Densidad ~5%
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Financial Services,1,0.005555555555555556,Densidad ~5%
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Healthcare,0,0,Densidad ~5%
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Industrials,0,0,Densidad ~5%
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Real Estate,0,0,Densidad ~5%
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Technology,3,0.016666666666666666,Densidad ~5%
+n = 126,07_NoOil_Fed2018,Crisis No Petrolera,Utilities,0,0,Densidad ~5%
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Basic Materials,0,0,StARS (b=0.05)
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Communication Services,0,0,StARS (b=0.05)
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Consumer Defensive,0,0,StARS (b=0.05)
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Financial Services,11,0.06111111111111111,StARS (b=0.05)
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Healthcare,0,0,StARS (b=0.05)
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Industrials,3,0.016666666666666666,StARS (b=0.05)
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Real Estate,0,0,StARS (b=0.05)
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Technology,0,0,StARS (b=0.05)
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Utilities,0,0,StARS (b=0.05)
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Basic Materials,0,0,Densidad ~5%
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Communication Services,0,0,Densidad ~5%
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Consumer Cyclical,0,0,Densidad ~5%
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Consumer Defensive,0,0,Densidad ~5%
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Financial Services,11,0.06111111111111111,Densidad ~5%
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Healthcare,0,0,Densidad ~5%
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Industrials,3,0.016666666666666666,Densidad ~5%
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Real Estate,0,0,Densidad ~5%
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Technology,0,0,Densidad ~5%
+n = 126,08_Mixto_COVID2020,Sistemico Mixto,Utilities,0,0,Densidad ~5%
+n = 252,01_Calma_2017,Calma,Basic Materials,0,0,StARS (b=0.05)
+n = 252,01_Calma_2017,Calma,Communication Services,0,0,StARS (b=0.05)
+n = 252,01_Calma_2017,Calma,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 252,01_Calma_2017,Calma,Consumer Defensive,0,0,StARS (b=0.05)
+n = 252,01_Calma_2017,Calma,Financial Services,0,0,StARS (b=0.05)
+n = 252,01_Calma_2017,Calma,Healthcare,0,0,StARS (b=0.05)
+n = 252,01_Calma_2017,Calma,Industrials,0,0,StARS (b=0.05)
+n = 252,01_Calma_2017,Calma,Real Estate,0,0,StARS (b=0.05)
+n = 252,01_Calma_2017,Calma,Technology,0,0,StARS (b=0.05)
+n = 252,01_Calma_2017,Calma,Utilities,0,0,StARS (b=0.05)
+n = 252,01_Calma_2017,Calma,Basic Materials,0,0,Densidad ~5%
+n = 252,01_Calma_2017,Calma,Communication Services,0,0,Densidad ~5%
+n = 252,01_Calma_2017,Calma,Consumer Cyclical,0,0,Densidad ~5%
+n = 252,01_Calma_2017,Calma,Consumer Defensive,0,0,Densidad ~5%
+n = 252,01_Calma_2017,Calma,Financial Services,0,0,Densidad ~5%
+n = 252,01_Calma_2017,Calma,Healthcare,0,0,Densidad ~5%
+n = 252,01_Calma_2017,Calma,Industrials,1,0.005555555555555556,Densidad ~5%
+n = 252,01_Calma_2017,Calma,Real Estate,0,0,Densidad ~5%
+n = 252,01_Calma_2017,Calma,Technology,0,0,Densidad ~5%
+n = 252,01_Calma_2017,Calma,Utilities,0,0,Densidad ~5%
+n = 252,02_Calma_2024,Calma,Basic Materials,0,0,StARS (b=0.05)
+n = 252,02_Calma_2024,Calma,Communication Services,0,0,StARS (b=0.05)
+n = 252,02_Calma_2024,Calma,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 252,02_Calma_2024,Calma,Consumer Defensive,0,0,StARS (b=0.05)
+n = 252,02_Calma_2024,Calma,Financial Services,1,0.005555555555555556,StARS (b=0.05)
+n = 252,02_Calma_2024,Calma,Healthcare,0,0,StARS (b=0.05)
+n = 252,02_Calma_2024,Calma,Industrials,2,0.011111111111111112,StARS (b=0.05)
+n = 252,02_Calma_2024,Calma,Real Estate,1,0.005555555555555556,StARS (b=0.05)
+n = 252,02_Calma_2024,Calma,Technology,0,0,StARS (b=0.05)
+n = 252,02_Calma_2024,Calma,Utilities,4,0.022222222222222223,StARS (b=0.05)
+n = 252,02_Calma_2024,Calma,Basic Materials,0,0,Densidad ~5%
+n = 252,02_Calma_2024,Calma,Communication Services,0,0,Densidad ~5%
+n = 252,02_Calma_2024,Calma,Consumer Cyclical,0,0,Densidad ~5%
+n = 252,02_Calma_2024,Calma,Consumer Defensive,0,0,Densidad ~5%
+n = 252,02_Calma_2024,Calma,Financial Services,1,0.005555555555555556,Densidad ~5%
+n = 252,02_Calma_2024,Calma,Healthcare,0,0,Densidad ~5%
+n = 252,02_Calma_2024,Calma,Industrials,2,0.011111111111111112,Densidad ~5%
+n = 252,02_Calma_2024,Calma,Real Estate,1,0.005555555555555556,Densidad ~5%
+n = 252,02_Calma_2024,Calma,Technology,0,0,Densidad ~5%
+n = 252,02_Calma_2024,Calma,Utilities,4,0.022222222222222223,Densidad ~5%
+n = 252,03_OilCrash_2014,Shock Petrolero,Basic Materials,0,0,StARS (b=0.05)
+n = 252,03_OilCrash_2014,Shock Petrolero,Communication Services,0,0,StARS (b=0.05)
+n = 252,03_OilCrash_2014,Shock Petrolero,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 252,03_OilCrash_2014,Shock Petrolero,Consumer Defensive,0,0,StARS (b=0.05)
+n = 252,03_OilCrash_2014,Shock Petrolero,Financial Services,0,0,StARS (b=0.05)
+n = 252,03_OilCrash_2014,Shock Petrolero,Healthcare,0,0,StARS (b=0.05)
+n = 252,03_OilCrash_2014,Shock Petrolero,Industrials,0,0,StARS (b=0.05)
+n = 252,03_OilCrash_2014,Shock Petrolero,Real Estate,0,0,StARS (b=0.05)
+n = 252,03_OilCrash_2014,Shock Petrolero,Technology,0,0,StARS (b=0.05)
+n = 252,03_OilCrash_2014,Shock Petrolero,Utilities,0,0,StARS (b=0.05)
+n = 252,03_OilCrash_2014,Shock Petrolero,Basic Materials,6,0.03333333333333333,Densidad ~5%
+n = 252,03_OilCrash_2014,Shock Petrolero,Communication Services,0,0,Densidad ~5%
+n = 252,03_OilCrash_2014,Shock Petrolero,Consumer Cyclical,0,0,Densidad ~5%
+n = 252,03_OilCrash_2014,Shock Petrolero,Consumer Defensive,0,0,Densidad ~5%
+n = 252,03_OilCrash_2014,Shock Petrolero,Financial Services,0,0,Densidad ~5%
+n = 252,03_OilCrash_2014,Shock Petrolero,Healthcare,0,0,Densidad ~5%
+n = 252,03_OilCrash_2014,Shock Petrolero,Industrials,5,0.027777777777777776,Densidad ~5%
+n = 252,03_OilCrash_2014,Shock Petrolero,Real Estate,0,0,Densidad ~5%
+n = 252,03_OilCrash_2014,Shock Petrolero,Technology,0,0,Densidad ~5%
+n = 252,03_OilCrash_2014,Shock Petrolero,Utilities,0,0,Densidad ~5%
+n = 252,04_OilBottom_2015,Shock Petrolero,Basic Materials,0,0,StARS (b=0.05)
+n = 252,04_OilBottom_2015,Shock Petrolero,Communication Services,0,0,StARS (b=0.05)
+n = 252,04_OilBottom_2015,Shock Petrolero,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 252,04_OilBottom_2015,Shock Petrolero,Consumer Defensive,0,0,StARS (b=0.05)
+n = 252,04_OilBottom_2015,Shock Petrolero,Financial Services,0,0,StARS (b=0.05)
+n = 252,04_OilBottom_2015,Shock Petrolero,Healthcare,0,0,StARS (b=0.05)
+n = 252,04_OilBottom_2015,Shock Petrolero,Industrials,5,0.027777777777777776,StARS (b=0.05)
+n = 252,04_OilBottom_2015,Shock Petrolero,Real Estate,0,0,StARS (b=0.05)
+n = 252,04_OilBottom_2015,Shock Petrolero,Technology,0,0,StARS (b=0.05)
+n = 252,04_OilBottom_2015,Shock Petrolero,Utilities,0,0,StARS (b=0.05)
+n = 252,04_OilBottom_2015,Shock Petrolero,Basic Materials,5,0.027777777777777776,Densidad ~5%
+n = 252,04_OilBottom_2015,Shock Petrolero,Communication Services,0,0,Densidad ~5%
+n = 252,04_OilBottom_2015,Shock Petrolero,Consumer Cyclical,0,0,Densidad ~5%
+n = 252,04_OilBottom_2015,Shock Petrolero,Consumer Defensive,0,0,Densidad ~5%
+n = 252,04_OilBottom_2015,Shock Petrolero,Financial Services,3,0.016666666666666666,Densidad ~5%
+n = 252,04_OilBottom_2015,Shock Petrolero,Healthcare,0,0,Densidad ~5%
+n = 252,04_OilBottom_2015,Shock Petrolero,Industrials,7,0.03888888888888889,Densidad ~5%
+n = 252,04_OilBottom_2015,Shock Petrolero,Real Estate,0,0,Densidad ~5%
+n = 252,04_OilBottom_2015,Shock Petrolero,Technology,2,0.011111111111111112,Densidad ~5%
+n = 252,04_OilBottom_2015,Shock Petrolero,Utilities,0,0,Densidad ~5%
+n = 252,05_OilSpike_2022,Shock Petrolero,Basic Materials,0,0,StARS (b=0.05)
+n = 252,05_OilSpike_2022,Shock Petrolero,Communication Services,0,0,StARS (b=0.05)
+n = 252,05_OilSpike_2022,Shock Petrolero,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 252,05_OilSpike_2022,Shock Petrolero,Consumer Defensive,0,0,StARS (b=0.05)
+n = 252,05_OilSpike_2022,Shock Petrolero,Financial Services,0,0,StARS (b=0.05)
+n = 252,05_OilSpike_2022,Shock Petrolero,Healthcare,0,0,StARS (b=0.05)
+n = 252,05_OilSpike_2022,Shock Petrolero,Industrials,0,0,StARS (b=0.05)
+n = 252,05_OilSpike_2022,Shock Petrolero,Real Estate,0,0,StARS (b=0.05)
+n = 252,05_OilSpike_2022,Shock Petrolero,Technology,0,0,StARS (b=0.05)
+n = 252,05_OilSpike_2022,Shock Petrolero,Utilities,0,0,StARS (b=0.05)
+n = 252,05_OilSpike_2022,Shock Petrolero,Basic Materials,0,0,Densidad ~5%
+n = 252,05_OilSpike_2022,Shock Petrolero,Communication Services,0,0,Densidad ~5%
+n = 252,05_OilSpike_2022,Shock Petrolero,Consumer Cyclical,0,0,Densidad ~5%
+n = 252,05_OilSpike_2022,Shock Petrolero,Consumer Defensive,0,0,Densidad ~5%
+n = 252,05_OilSpike_2022,Shock Petrolero,Financial Services,0,0,Densidad ~5%
+n = 252,05_OilSpike_2022,Shock Petrolero,Healthcare,0,0,Densidad ~5%
+n = 252,05_OilSpike_2022,Shock Petrolero,Industrials,0,0,Densidad ~5%
+n = 252,05_OilSpike_2022,Shock Petrolero,Real Estate,0,0,Densidad ~5%
+n = 252,05_OilSpike_2022,Shock Petrolero,Technology,0,0,Densidad ~5%
+n = 252,05_OilSpike_2022,Shock Petrolero,Utilities,0,0,Densidad ~5%
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Basic Materials,2,0.011111111111111112,StARS (b=0.05)
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Communication Services,0,0,StARS (b=0.05)
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Consumer Defensive,0,0,StARS (b=0.05)
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Financial Services,1,0.005555555555555556,StARS (b=0.05)
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Healthcare,0,0,StARS (b=0.05)
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Industrials,1,0.005555555555555556,StARS (b=0.05)
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Real Estate,0,0,StARS (b=0.05)
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Technology,0,0,StARS (b=0.05)
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Utilities,0,0,StARS (b=0.05)
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Basic Materials,14,0.07777777777777778,Densidad ~5%
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Communication Services,3,0.016666666666666666,Densidad ~5%
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Consumer Cyclical,0,0,Densidad ~5%
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Consumer Defensive,0,0,Densidad ~5%
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Financial Services,4,0.022222222222222223,Densidad ~5%
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Healthcare,4,0.022222222222222223,Densidad ~5%
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Industrials,22,0.12222222222222222,Densidad ~5%
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Real Estate,0,0,Densidad ~5%
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Technology,0,0,Densidad ~5%
+n = 252,06_NoOil_Euro2011,Crisis No Petrolera,Utilities,0,0,Densidad ~5%
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Basic Materials,0,0,StARS (b=0.05)
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Communication Services,0,0,StARS (b=0.05)
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Consumer Defensive,0,0,StARS (b=0.05)
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Financial Services,0,0,StARS (b=0.05)
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Healthcare,0,0,StARS (b=0.05)
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Industrials,2,0.011111111111111112,StARS (b=0.05)
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Real Estate,0,0,StARS (b=0.05)
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Technology,0,0,StARS (b=0.05)
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Utilities,0,0,StARS (b=0.05)
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Basic Materials,0,0,Densidad ~5%
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Communication Services,0,0,Densidad ~5%
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Consumer Cyclical,0,0,Densidad ~5%
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Consumer Defensive,0,0,Densidad ~5%
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Financial Services,0,0,Densidad ~5%
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Healthcare,0,0,Densidad ~5%
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Industrials,2,0.011111111111111112,Densidad ~5%
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Real Estate,0,0,Densidad ~5%
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Technology,0,0,Densidad ~5%
+n = 252,07_NoOil_Fed2018,Crisis No Petrolera,Utilities,0,0,Densidad ~5%
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Basic Materials,0,0,StARS (b=0.05)
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Communication Services,0,0,StARS (b=0.05)
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Consumer Cyclical,0,0,StARS (b=0.05)
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Consumer Defensive,0,0,StARS (b=0.05)
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Financial Services,10,0.05555555555555555,StARS (b=0.05)
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Healthcare,0,0,StARS (b=0.05)
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Industrials,1,0.005555555555555556,StARS (b=0.05)
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Real Estate,0,0,StARS (b=0.05)
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Technology,0,0,StARS (b=0.05)
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Utilities,0,0,StARS (b=0.05)
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Basic Materials,5,0.027777777777777776,Densidad ~5%
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Communication Services,0,0,Densidad ~5%
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Consumer Cyclical,0,0,Densidad ~5%
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Consumer Defensive,0,0,Densidad ~5%
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Financial Services,29,0.16111111111111112,Densidad ~5%
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Healthcare,0,0,Densidad ~5%
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Industrials,10,0.05555555555555555,Densidad ~5%
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Real Estate,1,0.005555555555555556,Densidad ~5%
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Technology,1,0.005555555555555556,Densidad ~5%
+n = 252,08_Mixto_COVID2020,Sistemico Mixto,Utilities,0,0,Densidad ~5%
