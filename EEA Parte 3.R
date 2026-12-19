@@ -198,7 +198,7 @@ plot(g_true, layout = lay_fijo, vertex.color = col_nodos, vertex.size = 7,
      vertex.label = NA, edge.color = "grey65", edge.width = 0.9,
      main = sprintf("Grafo Verdadero (4 modulos)\n%d aristas reales", ecount(g_true)))
 
-# En el grafo estimado: gris = arista correcta (TP), rojo = falso positivo (FP)
+# En el grafo estimado: verde = arista correcta (TP), rojo = falso positivo (FP)
 el_est <- as_edgelist(g_stars, names = FALSE)
 e_col  <- ifelse(A_true[el_est] == 1, "#35B779", "#DC2626")
 

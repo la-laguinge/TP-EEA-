@@ -432,8 +432,8 @@ p2 <- ggplot(df_p2, aes(x = etiqueta, y = valor, fill = metodo)) +
   facet_wrap(~ indicador, scales = "free_y", ncol = 1) +
   scale_fill_manual(values = c("GLASSO (Densidad ~5%)" = "#31688E", "Pearson (Densidad ~5%)" = "#94A3B8")) +
   labs(
-    title    = "Por que usar GLASSO y no Pearson? Comparacion a Igual Densidad (~5%)",
-    subtitle = "GLASSO filtra el factor comun del mercado y revela mayor estructura modular y aislamiento real",
+    title    = "GLASSO vs Pearson a Igual Densidad (~5%)",
+    subtitle = "A igual cantidad de aristas, ambos metodos ordenan los regimenes de forma muy similar;\nla ventaja de GLASSO es que cada arista se interpreta como dependencia condicional (directa)",
     x = NULL, y = NULL, fill = "Metodo"
   ) +
   theme_minimal(base_size = 11) +
